@@ -1,0 +1,25 @@
+{
+  "name": "a-december-letter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --config vite.dev.config.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test --project chromium --project webkit --project production",
+    "screenshots": "playwright test --project review"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "@fontsource/lora": "5.3.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}

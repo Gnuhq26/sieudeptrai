@@ -1,0 +1,301 @@
+[
+  {
+    "path": "assets/backgrounds/paper-texture.webp",
+    "source": "originals/paper-texture.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 407406,
+    "alpha": false,
+    "alpha_range": null,
+    "source_crop": null,
+    "sha256": "07bc4eb06da8c6588a34781b74e5a6e6fe6ed9f844d04d6338a37795072cff26"
+  },
+  {
+    "path": "assets/backgrounds/burgundy-velvet.webp",
+    "source": "originals/burgundy-velvet.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 317338,
+    "alpha": false,
+    "alpha_range": null,
+    "source_crop": null,
+    "sha256": "4345809b7fc164a348b31b80a6cd66abc57c7c32e5d29eb28c87b5252da182f0"
+  },
+  {
+    "path": "assets/backgrounds/midnight-scene.webp",
+    "source": "originals/midnight-scene.png",
+    "width": 941,
+    "height": 1672,
+    "bytes": 196474,
+    "alpha": false,
+    "alpha_range": null,
+    "source_crop": null,
+    "sha256": "c2d37f3c6360bc2545e49a2ccb97ad53116d851ed77c34864adb4e4786789027"
+  },
+  {
+    "path": "assets/decorations/white-lilies.webp",
+    "source": "originals/white-lilies.png",
+    "width": 1160,
+    "height": 1060,
+    "bytes": 245422,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      66,
+      121,
+      1202,
+      1157
+    ],
+    "sha256": "33ecc31fa2c5d5ba6ec113c3c706cc568da750bf8fa812371f0ba505e3504959"
+  },
+  {
+    "path": "assets/envelope/envelope-closed.webp",
+    "source": "originals/envelope-closed.png",
+    "width": 1211,
+    "height": 804,
+    "bytes": 395252,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      34,
+      265,
+      1221,
+      1045
+    ],
+    "sha256": "9dd644609571a103d4986851fca2a988f3b52b0fbdf10e78190a30691375ecd2"
+  },
+  {
+    "path": "assets/envelope/envelope-opened.webp",
+    "source": "originals/envelope-opened.png",
+    "width": 1203,
+    "height": 1260,
+    "bytes": 397544,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      43,
+      9,
+      1222,
+      1245
+    ],
+    "sha256": "cb1c2fda09f70c47af71f9b8aa387568c6802a188e309b281be51303f228bd3b"
+  },
+  {
+    "path": "assets/decorations/bow.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 713,
+    "height": 516,
+    "bytes": 97554,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      84,
+      32,
+      773,
+      524
+    ],
+    "sha256": "2e76a03633d77413ffb4dcc90adb1c294c15ca9d1ddad0ebe692ff99d2091c18"
+  },
+  {
+    "path": "assets/decorations/wax-seal.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 334,
+    "height": 322,
+    "bytes": 35130,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      865,
+      40,
+      1175,
+      338
+    ],
+    "sha256": "c7d873029f5224b0817f5a627e897ece49130b8c56147d2e18cc40f85ac02fe2"
+  },
+  {
+    "path": "assets/decorations/ribbon.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 722,
+    "height": 279,
+    "bytes": 35792,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      37,
+      515,
+      735,
+      770
+    ],
+    "sha256": "ff36e6ad69cf8f0cd369ef707aa81873c839827eeb568421b7682f00019eb1e2"
+  },
+  {
+    "path": "assets/decorations/tape-rose.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 399,
+    "height": 150,
+    "bytes": 22664,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      820,
+      367,
+      1195,
+      493
+    ],
+    "sha256": "96d3ffb7b5581d4d699ee7f0060b59b10d97027e37d8c97627812bed77e761c6"
+  },
+  {
+    "path": "assets/decorations/tape-cream.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 412,
+    "height": 140,
+    "bytes": 21080,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      807,
+      512,
+      1195,
+      628
+    ],
+    "sha256": "936d5010a7540d2841035588df1393c06033f895f503f937e38bfc1030086929"
+  },
+  {
+    "path": "assets/decorations/paper-strip-small.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 377,
+    "height": 133,
+    "bytes": 19158,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      823,
+      659,
+      1176,
+      768
+    ],
+    "sha256": "05e3bf6e10725cf2753479e9a707a6a3ee16d5536ba6774cb3391204a9d73223"
+  },
+  {
+    "path": "assets/decorations/torn-paper.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 507,
+    "height": 306,
+    "bytes": 46660,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      734,
+      792,
+      1217,
+      1074
+    ],
+    "sha256": "c3ba12969ec6cde9a64bf3d3378195522559210476f45a521e8fec98190cd43f"
+  },
+  {
+    "path": "assets/decorations/paper-strip-long.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 491,
+    "height": 155,
+    "bytes": 28690,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      737,
+      1078,
+      1204,
+      1209
+    ],
+    "sha256": "7f80efb55cd45ac829537f42f97cfe7ebc20916e7cf9aa4c6ea3caf22beb42d0"
+  },
+  {
+    "path": "assets/decorations/single-lily.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 444,
+    "height": 503,
+    "bytes": 56186,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      18,
+      732,
+      438,
+      1211
+    ],
+    "sha256": "dfffb0c9e591c4f409c3b3c88a38b47b4e7e0e63114877c7ecc574de44ceeb4f"
+  },
+  {
+    "path": "assets/decorations/dried-flowers.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 385,
+    "height": 428,
+    "bytes": 59480,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      419,
+      644,
+      780,
+      1048
+    ],
+    "sha256": "108724fbabfe485ed539c1bb37613504b4628e8c2bc9b8722833bd252cd1d5c1"
+  },
+  {
+    "path": "assets/decorations/pressed-burgundy-flower.webp",
+    "source": "originals/scrapbook-elements.png",
+    "width": 302,
+    "height": 279,
+    "bytes": 31124,
+    "alpha": true,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source_crop": [
+      416,
+      969,
+      694,
+      1224
+    ],
+    "sha256": "44b29c80aa166b846c5132ec2615643a9e3d3f1001187898aa1bbb6a8b3b9b8d"
+  }
+]

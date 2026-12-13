@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "fixture": true,
+  "delivery": {
+    "trackingCode": "DEMO-25122026",
+    "sender": "[OWNER_SENDER]",
+    "recipient": "[OWNER_RECIPIENT]",
+    "origin": "Japan",
+    "destination": "Vietnam",
+    "goods": "Vài thứ bí mật",
+    "fee": "01 nụ cười",
+    "note": "[OWNER_DELIVERY_NOTE]"
+  },
+  "birthday": {
+    "date": "2026-12-25",
+    "greeting": [
+      "[OWNER_BIRTHDAY_GREETING]"
+    ]
+  },
+  "memories": {
+    "intro": "[OWNER_MEMORIES_INTRO]",
+    "items": [
+      {
+        "id": "memory-01",
+        "mediaId": "photo-01",
+        "kind": "photo",
+        "alt": "[OWNER_ALT]",
+        "caption": "[OWNER_CAPTION]",
+        "back": "[OWNER_OBSERVATION]"
+      },
+      {
+        "id": "memory-02",
+        "mediaId": "photo-02",
+        "kind": "photo",
+        "alt": "[OWNER_ALT]",
+        "caption": "[OWNER_CAPTION]",
+        "back": "[OWNER_OBSERVATION]"
+      },
+      {
+        "id": "memory-03",
+        "mediaId": "photo-03",
+        "kind": "photo",
+        "alt": "[OWNER_ALT]",
+        "caption": "[OWNER_CAPTION]",
+        "back": "[OWNER_OBSERVATION]"
+      }
+    ]
+  },
+  "behind": {
+    "videoId": null,
+    "photoIds": [],
+    "intro": "[OWNER_BEHIND_INTRO]",
+    "transcript": null
+  },
+  "letter": {
+    "pages": [
+      {
+        "mediaId": "letter-01",
+        "alt": "[OWNER_SCAN_ALT]"
+      }
+    ],
+    "transcript": null,
+    "allowSave": false
+  },
+  "ending": {
+    "paragraphs": [
+      "[OWNER_ENDING]"
+    ],
+    "voiceId": null,
+    "voiceTranscript": null
+  },
+  "music": {
+    "mediaId": null
+  },
+  "bonus": {
+    "enabled": false,
+    "notes": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "media": {
+    "photo-01": {
+      "storageKey": "private/v2/photo-01.webp",
+      "mime": "image/webp"
+    },
+    "photo-02": {
+      "storageKey": "private/v2/photo-02.webp",
+      "mime": "image/webp"
+    },
+    "photo-03": {
+      "storageKey": "private/v2/photo-03.webp",
+      "mime": "image/webp"
+    },
+    "letter-01": {
+      "storageKey": "private/v2/letter-01.webp",
+      "mime": "image/webp"
+    }
+  }
+}

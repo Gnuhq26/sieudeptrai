@@ -1,0 +1,25 @@
+# Product specification v2.0 — A Special Delivery
+Status: owner-approved concept and experience; design board direction 04A approved; 04B/C visual approval pending. This delta replaces v1 product sequence, duration, indicators and no-mini-game restrictions. Existing v1 safety/auth/technical constraints apply. Scope target: 25 December 2026 (Friday). UI body Vietnamese, scene titles English. Date and tracking code are fictional gift labels, not actual postal tracking.
+
+## Canonical journey
+| ID / internal key | Title | Interaction / states | Completion and next |
+|---|---|---|---|
+| 00 / gate | Only For You | Existing PIN screen, 6 digit string. Valid -> authenticated load. | Success -> 01 only once protected content is ready. No private identity before auth. |
+| 01 / delivery | Special Delivery | Package + live waybill, await -> delivered; confirm button triggers stamp. | Acknowledge then open parcel; explicit next to 01.5. |
+| 01.5 / unbox | Unbox Your Gift | tied -> untied -> open, reveal four objects (cake, camera, film, envelope). | Tap object/controls to open; one primary CTA to cake. Optional skip resolves open state. |
+| 02 / wish | Make a Wish | three symbolic unlit candles; tap each -> lit; all lit dims light; blow via button -> extinguished/confetti/reveal greeting. | Replay optional; skip reveals greeting, next to 03. No mic, no capture/store wish. |
+| 03 / memories | Little Things About You | camera shutter -> print photo -> developed -> flip back/front. Three photos default. Add each to album, retain all, reopen any. | Next after all or skip. No loss on revisit/resize. Final note hints at real letter. |
+| 04 / behind | Behind the Letter | Optional authentic 15–25s video; click play, native accessible controls; or 3–5 real photos, or concise owner-approved intro. | Can skip immediately. No simulated playback in release. |
+| 05 / letter | A Letter From Afar | sealed -> opened. Real scan pages with zoom, prev/next; owner-approved transcript optional. | Stay to read, explicit next. Optional save with clear OS privacy note. |
+| 06 / ending | Until I See You | night scene + closing text + actual voice controls play/pause/seek/replay. | Main journey ends here. Optional bonus CTA only if enabled. |
+| 07 / bonus | Open When... | three small envelopes, tap opens each note, close/reopen; no dates locked. | Return to 06; no auto-reset. Optional and release-gated. |
+
+Navigation: six main chapter indicators 01–06; 01.5 is substate of 01, not an extra dot. Bonus has separate label not seventh required step. No full menu or sidebar listing spoilers. Back/next through previous visited scenes, preserve all interaction progress in valid document memory; skip on 01.5/02/03/04; back from 07 returns 06. No automatic chapter transitions except successful auth -> 01. Browser back/forward may leave page; BFCache restoration re-locks. No persistent recipient state. Progress is illustrative, not gamified scoring. No time pressure; suggested 3–5 minutes before letter but no forced durations.
+
+## Fictional waybill and tone
+December Express; tracking VA-25122026; Hưng (Japan) -> Vân Anh (Vietnam); goods 'Vài thứ bí mật'; fee '01 nụ cười'; optional 'Không cần đổi trả đâu em :)))'. All values editable in protected content. Stamp DELIVERED after confirm only. Example text is proposed, owner can edit. Birthday greeting and personal memory notes are owner-supplied. Do not use wording generated in mockups as final personal statements. No explicit address or real tracking number. Hidden stamp/receipt easter eggs P1; don't block access. No quiz requiring proof of affection.
+
+## State & failure semantics
+Use canonical typed scene keys, not floating-point chapter numbers. Gate state/authorized app state separate. Reducer or equivalent pure state controller; immutable state, render derived UI. Unbox: three states; candle bitset length 3 plus celebrated boolean; skip sets terminal state. Memories: count, album list, selected photo and side; preserve after revisits; do not require animation completion. Behind: media position, fallback/skip. Letter: open, page index, zoom; clamp on manifest. Ending: voice progress; bonus active letter. Back/resize/reduced-motion preserve memory. Optional scenes missing content degrade safely. Lock/expiry interrupts animation, invalidates auth generation, aborts fetches, resets all private state including scene progress/media, releases audio/Blob URLs. Late response cannot reopen. No personal analytics or server saving interaction history.
+
+P0: 00–06 plus usable Behind fallback, real owner-approved content and release security. P1: Open When, hidden stamp/receipt, optional SFX, additional visuals; disable absent bonus via feature flag, no placeholder CTA in production. Do not add paper-plane travel game, 3D, extra chapter, microphone or arbitrary navigation without approval. Real letter scan is central; no fake handwriting as substitute. Long-term keepsake, fresh PIN every opening, recipient can revisit entire journey without prior state. Preserve optional save behavior only with owner's privacy approval. No identity proof beyond PIN.

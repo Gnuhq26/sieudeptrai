@@ -1,0 +1,362 @@
+[
+  {
+    "path": "AGENTS_V2_ADDENDUM.md",
+    "bytes": 2394,
+    "sha256": "ea12d4563c25cc8f7d406405a24a8e0162174bc257e8397b497f3437d19ed18b"
+  },
+  {
+    "path": "README_VI.md",
+    "bytes": 3807,
+    "sha256": "afed09662d7c59fd30508135eeade031b4c356381433fda0ddbcb306ba139101"
+  },
+  {
+    "path": "assets/reused/backgrounds/burgundy-velvet.webp",
+    "bytes": 317338,
+    "sha256": "4345809b7fc164a348b31b80a6cd66abc57c7c32e5d29eb28c87b5252da182f0"
+  },
+  {
+    "path": "assets/reused/backgrounds/midnight-scene.webp",
+    "bytes": 196474,
+    "sha256": "c2d37f3c6360bc2545e49a2ccb97ad53116d851ed77c34864adb4e4786789027"
+  },
+  {
+    "path": "assets/reused/backgrounds/paper-texture.webp",
+    "bytes": 407406,
+    "sha256": "07bc4eb06da8c6588a34781b74e5a6e6fe6ed9f844d04d6338a37795072cff26"
+  },
+  {
+    "path": "assets/reused/decorations/bow.webp",
+    "bytes": 97554,
+    "sha256": "2e76a03633d77413ffb4dcc90adb1c294c15ca9d1ddad0ebe692ff99d2091c18"
+  },
+  {
+    "path": "assets/reused/decorations/dried-flowers.webp",
+    "bytes": 59480,
+    "sha256": "108724fbabfe485ed539c1bb37613504b4628e8c2bc9b8722833bd252cd1d5c1"
+  },
+  {
+    "path": "assets/reused/decorations/paper-strip-long.webp",
+    "bytes": 28690,
+    "sha256": "7f80efb55cd45ac829537f42f97cfe7ebc20916e7cf9aa4c6ea3caf22beb42d0"
+  },
+  {
+    "path": "assets/reused/decorations/paper-strip-small.webp",
+    "bytes": 19158,
+    "sha256": "05e3bf6e10725cf2753479e9a707a6a3ee16d5536ba6774cb3391204a9d73223"
+  },
+  {
+    "path": "assets/reused/decorations/pressed-burgundy-flower.webp",
+    "bytes": 31124,
+    "sha256": "44b29c80aa166b846c5132ec2615643a9e3d3f1001187898aa1bbb6a8b3b9b8d"
+  },
+  {
+    "path": "assets/reused/decorations/ribbon.webp",
+    "bytes": 35792,
+    "sha256": "ff36e6ad69cf8f0cd369ef707aa81873c839827eeb568421b7682f00019eb1e2"
+  },
+  {
+    "path": "assets/reused/decorations/single-lily.webp",
+    "bytes": 56186,
+    "sha256": "dfffb0c9e591c4f409c3b3c88a38b47b4e7e0e63114877c7ecc574de44ceeb4f"
+  },
+  {
+    "path": "assets/reused/decorations/tape-cream.webp",
+    "bytes": 21080,
+    "sha256": "936d5010a7540d2841035588df1393c06033f895f503f937e38bfc1030086929"
+  },
+  {
+    "path": "assets/reused/decorations/tape-rose.webp",
+    "bytes": 22664,
+    "sha256": "96d3ffb7b5581d4d699ee7f0060b59b10d97027e37d8c97627812bed77e761c6"
+  },
+  {
+    "path": "assets/reused/decorations/torn-paper.webp",
+    "bytes": 46660,
+    "sha256": "c3ba12969ec6cde9a64bf3d3378195522559210476f45a521e8fec98190cd43f"
+  },
+  {
+    "path": "assets/reused/decorations/wax-seal.webp",
+    "bytes": 35130,
+    "sha256": "c7d873029f5224b0817f5a627e897ece49130b8c56147d2e18cc40f85ac02fe2"
+  },
+  {
+    "path": "assets/reused/decorations/white-lilies.webp",
+    "bytes": 245422,
+    "sha256": "33ecc31fa2c5d5ba6ec113c3c706cc568da750bf8fa812371f0ba505e3504959"
+  },
+  {
+    "path": "assets/reused/envelope/envelope-closed.webp",
+    "bytes": 395252,
+    "sha256": "9dd644609571a103d4986851fca2a988f3b52b0fbdf10e78190a30691375ecd2"
+  },
+  {
+    "path": "assets/reused/envelope/envelope-opened.webp",
+    "bytes": 397544,
+    "sha256": "cb1c2fda09f70c47af71f9b8aa387568c6802a188e309b281be51303f228bd3b"
+  },
+  {
+    "path": "assets/vector/box-body.svg",
+    "bytes": 1366,
+    "sha256": "d4f589e4fb895047961b9214b9adc2d7d2a7b240f355322d3edd23b898800a85"
+  },
+  {
+    "path": "assets/vector/box-lid.svg",
+    "bytes": 1154,
+    "sha256": "0197b40c4e9d6124e5fc295241fd64d3d0432e48c3e0eb64f77f0814d71767c6"
+  },
+  {
+    "path": "assets/vector/box-ribbon.svg",
+    "bytes": 1247,
+    "sha256": "3b3319407d468a6bc8d9ee82212ca9b65cd99d70faee602b33d734f6d1aae73f"
+  },
+  {
+    "path": "assets/vector/cake.svg",
+    "bytes": 2605,
+    "sha256": "f2c1c707233d601aa9dcd8b0d1726f29d6568fd56d3a16eff712503b2eacb6e6"
+  },
+  {
+    "path": "assets/vector/camera.svg",
+    "bytes": 1655,
+    "sha256": "e982afb92a711fb466b63dce0845d9ff6b7d8d0e54050ec71629510d7e648d4b"
+  },
+  {
+    "path": "assets/vector/film-roll.svg",
+    "bytes": 2042,
+    "sha256": "7c5160882bca243107b2812d271a1446fb19219d290b2d17cabcb804880d6143"
+  },
+  {
+    "path": "assets/vector/parcel.svg",
+    "bytes": 1230,
+    "sha256": "efcb4c36f9bcb769ad5bebf44f9917ca4bf5550115b630f197e778f54e249936"
+  },
+  {
+    "path": "assets/vector/stamp.svg",
+    "bytes": 1152,
+    "sha256": "cab36fe8bbd8767a84454ed5cb61cc2c9c04bcc06cd7f51acfd05ad5690a5de9"
+  },
+  {
+    "path": "content/OWNER_CHECKLIST.md",
+    "bytes": 1000,
+    "sha256": "3c358bd186712b742bbca0f134a5bc9f6d84a855bb0201bfebc08c257f7bddd0"
+  },
+  {
+    "path": "content/content.example.json",
+    "bytes": 1627,
+    "sha256": "b0502c956e9867bb10276d58b7d852bc4b0ebe3956f3e27c3c457f24d6da188a"
+  },
+  {
+    "path": "content/media-map.example.json",
+    "bytes": 438,
+    "sha256": "37f3ee1dad63f99652e8b4e65aca16aec390f1c5bc58e8888c406bb5db78377c"
+  },
+  {
+    "path": "docs/ACCEPTANCE_V2.md",
+    "bytes": 3691,
+    "sha256": "a1020ed0f5698eaafaaf47146588556068a083a09f317365f939d7513a556773"
+  },
+  {
+    "path": "docs/ART_DIRECTION_V2.md",
+    "bytes": 4623,
+    "sha256": "1ceb46ca05b8130068d58559116b7ae4328ee4815fd63258702f9741cc5b6c8a"
+  },
+  {
+    "path": "docs/ASSET_GUIDE_V2.md",
+    "bytes": 2255,
+    "sha256": "86fb40db3af7bee280176601b36536f734f1f11184eb0074000172b4268e5846"
+  },
+  {
+    "path": "docs/CONTENT_SPEC_V2.md",
+    "bytes": 2520,
+    "sha256": "0e8cd2c138bfda482eb6f423a9875354b916acfdb0cc2ac2828348c38d672ce9"
+  },
+  {
+    "path": "docs/IMPLEMENTATION_PLAN_V2.md",
+    "bytes": 3480,
+    "sha256": "5ad6f9e14698c78a8d81e998416086feb69d31cdf708dd908b73de487563339c"
+  },
+  {
+    "path": "docs/PRODUCT_SPEC_V2.md",
+    "bytes": 5168,
+    "sha256": "9b814209662f73fdac3ce8ba4d7c19bac3dec82219943228b76443f858d456be"
+  },
+  {
+    "path": "docs/SECURITY_DELTA_V2.md",
+    "bytes": 3542,
+    "sha256": "e06fad55317a7a0781c3ea917ccb7b4ef04967b635c9fb9530565fc60fab8113"
+  },
+  {
+    "path": "prompts/CODEX_START_PROMPT_V2.md",
+    "bytes": 2464,
+    "sha256": "d9180596f19dca117b6e292b66f36f90684acc7b825844285c84ee61ba505e55"
+  },
+  {
+    "path": "prompts/NEXT_MILESTONES.md",
+    "bytes": 1747,
+    "sha256": "59910099f2f4ab377f14e31cda8b471ec771623e9aba18dddf38449119b65d1a"
+  },
+  {
+    "path": "prototype/index.html",
+    "bytes": 3210139,
+    "sha256": "45fce80fdd1c9c379f5e36902d647679a79077856a7c7d986bfdda6c96ae1473"
+  },
+  {
+    "path": "qa/01-5-closed-1440x900.png",
+    "bytes": 1584553,
+    "sha256": "467a05ff455a5455ed40dfb10eeed3d3bf8b8d4640024c62446942b6c0b239d2"
+  },
+  {
+    "path": "qa/01-5-closed-393x852.png",
+    "bytes": 465491,
+    "sha256": "a0772b6fc8f7edcea309031a8d121fdbd6959923efc2c23671959590a2645f11"
+  },
+  {
+    "path": "qa/01-5-open-1440x900.png",
+    "bytes": 1646492,
+    "sha256": "5eef1aed2e05179533363c696ed536e5a5330ff89cc86c7c441845bfecf43d7a"
+  },
+  {
+    "path": "qa/01-5-open-393x852.png",
+    "bytes": 496557,
+    "sha256": "f9f1a82251755619a62ef4f435bb52cf24e5a3f31a4f361f62aa9c98a9dcc230"
+  },
+  {
+    "path": "qa/01-delivery-1440x900.png",
+    "bytes": 1483800,
+    "sha256": "40f9b6d51a57e9feb4d4ed478007183635fa168e200b1f6e1bd29bd49efa9e91"
+  },
+  {
+    "path": "qa/01-delivery-393x852.png",
+    "bytes": 410263,
+    "sha256": "b212676cdf08696fa80609eef6e4ed771d1cafce83232ba1e9e5e6709d7d953b"
+  },
+  {
+    "path": "qa/02-lit-1440x900.png",
+    "bytes": 711967,
+    "sha256": "c267d7ca75240ddd8b3e6c4cc7c51bf615e9cf9fe28e25481897879c348381a6"
+  },
+  {
+    "path": "qa/02-lit-393x852.png",
+    "bytes": 187753,
+    "sha256": "44927451d98365d57184e97f87bc723acb87d80e3d99af9be5e60520987a3137"
+  },
+  {
+    "path": "qa/03-memories-1440x900.png",
+    "bytes": 1663867,
+    "sha256": "9154b0121cb23b5c1dcdc0f7b4cef7b6cc88d478b5ddc20236ffcf2479500ca5"
+  },
+  {
+    "path": "qa/03-memories-393x852.png",
+    "bytes": 496960,
+    "sha256": "9361db6aaabbef1df742b55fe070ece172933c020e7d9c5494ab36e16f843e84"
+  },
+  {
+    "path": "qa/04-behind-1440x900.png",
+    "bytes": 1528094,
+    "sha256": "8a68ac92675904c1e5dcc47a930dcc9ae708ecc5afa59d1685d8a36e6397b2eb"
+  },
+  {
+    "path": "qa/04-behind-393x852.png",
+    "bytes": 412016,
+    "sha256": "5cb7fd600edc72bb02c1328f1bf68ca77e4dac9697b4626035a1ba322e0f78c4"
+  },
+  {
+    "path": "qa/05-letter-1440x900.png",
+    "bytes": 1505462,
+    "sha256": "463174b07eb0af882eea8487983a39c9e6adb27e33e87875b9a0c3dd0d64582a"
+  },
+  {
+    "path": "qa/05-letter-393x852.png",
+    "bytes": 419501,
+    "sha256": "a1c67d80413c578cd9ed8774b213f9a86491d9cf4e6fbf47bb160abc5095f216"
+  },
+  {
+    "path": "qa/06-ending-1440x900.png",
+    "bytes": 931672,
+    "sha256": "81624d9074aeed336d388ebdb93ec165313a92c01078e1cd99766a18fbf114a4"
+  },
+  {
+    "path": "qa/06-ending-393x852.png",
+    "bytes": 273656,
+    "sha256": "c8bd3940cbb83ac8336e186a85cefb67975f1aaecbdaf42d03fa4ae3e85f98f8"
+  },
+  {
+    "path": "qa/07-bonus-1440x900.png",
+    "bytes": 594668,
+    "sha256": "93f4cae8a80d4676901d1e15456361f0c0cf4f3a3dc4a405a866345dd9c5306d"
+  },
+  {
+    "path": "qa/07-bonus-393x852.png",
+    "bytes": 144902,
+    "sha256": "b095785568996e3871200926001813a57782d1500b4d97309dace6aedfd9cbed"
+  },
+  {
+    "path": "qa/QA_REPORT.md",
+    "bytes": 1778,
+    "sha256": "cf874f3749f300eb94565b5331f98477f02a06f230052b95057dd1da789506a5"
+  },
+  {
+    "path": "qa/prototype-test-results.json",
+    "bytes": 537,
+    "sha256": "0da94f5a5ff3c70fc62277a19159ed46bf23c17389303f459caf208131e7b134"
+  },
+  {
+    "path": "qa/prototype_smoke_test.py",
+    "bytes": 2388,
+    "sha256": "23898c23e69633f91c9141ad39868f603b4cba54efe9f2346e1c96886c8ee405"
+  },
+  {
+    "path": "references/00-current-demo-unlocked.png",
+    "bytes": 493210,
+    "sha256": "93c9ff8286259610ae5766be470c15e984e3618e59d559fe18d83c5a88c4583a"
+  },
+  {
+    "path": "references/00-current-desktop.png",
+    "bytes": 2523603,
+    "sha256": "5dce5e8100e42a93687229342b118cf25e0beb109a6b24d2c788bcd5775c7619"
+  },
+  {
+    "path": "references/00-current-mobile.png",
+    "bytes": 493525,
+    "sha256": "7fad5c9ab0c019714b2f12090dcab82445314e1b9643af5641724c82894a5dd4"
+  },
+  {
+    "path": "references/04A-desktop-design-board.png",
+    "bytes": 2921408,
+    "sha256": "266132b6f09a92ed987b1b6b31803c15bec5e59889c61fc9689b098fbedc70eb"
+  },
+  {
+    "path": "references/04A-mobile-design-board.png",
+    "bytes": 2952122,
+    "sha256": "8567759b39b46d7679dc9644272ca6c06ec0e44851517eea50758b4cd887ed52"
+  },
+  {
+    "path": "references/legacy/desktop/02-through-my-eyes.png",
+    "bytes": 2853003,
+    "sha256": "cdd777b41302896caa7dde1701b56ed52b2063fbbe7e474ef3998bf8e224d56a"
+  },
+  {
+    "path": "references/legacy/desktop/03-letter-from-afar.png",
+    "bytes": 2843074,
+    "sha256": "c0cbf6aa78faf5f59a5643f8e25bb7f03518f415111e924ee9ba00dd0166f870"
+  },
+  {
+    "path": "references/legacy/desktop/04-until-i-see-you.png",
+    "bytes": 2216083,
+    "sha256": "19a545399f80ed9c272f1fad412f1873fd33137290b51de510ae9f896f74e0dd"
+  },
+  {
+    "path": "references/legacy/mobile/02-through-my-eyes.png",
+    "bytes": 2796894,
+    "sha256": "f9670844342a2523ca969aa2bf8ea8f666dbbf85c0cb1efb1de8aeeeac285275"
+  },
+  {
+    "path": "references/legacy/mobile/03-letter-from-afar.png",
+    "bytes": 2785482,
+    "sha256": "b0cbad938829a10bd5cb7fa413e142eaa99fd56b05eefab37e8b4acd143b724c"
+  },
+  {
+    "path": "references/legacy/mobile/04-until-i-see-you.png",
+    "bytes": 2131739,
+    "sha256": "68ec84d9d97fcbddcd42bf7b5351e0ecc6ae1894f720e26e2b60309bc924592c"
+  }
+]

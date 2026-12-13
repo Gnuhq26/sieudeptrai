@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "birthday": {
+    "date": "2026-12-25",
+    "heading": "A Special Day",
+    "greeting": [
+      "[OWNER_GREETING]"
+    ],
+    "cta": "Bắt đầu nhé ♡"
+  },
+  "appreciation": {
+    "heading": "Through My Eyes",
+    "intro": "[OWNER_INTRO]",
+    "observations": [
+      "[OWNER_OBSERVATION_1]",
+      "[OWNER_OBSERVATION_2]",
+      "[OWNER_OBSERVATION_3]"
+    ],
+    "photos": []
+  },
+  "letter": {
+    "heading": "A Letter From Afar",
+    "salutation": "[OWNER_SALUTATION]",
+    "paragraphs": [
+      "[OWNER_LETTER]"
+    ],
+    "signature": "[OWNER_SIGNATURE]"
+  },
+  "ending": {
+    "heading": "Until I See You",
+    "paragraphs": [
+      "[OWNER_CLOSING]"
+    ],
+    "voiceId": null
+  },
+  "music": {
+    "mediaId": null
+  }
+}

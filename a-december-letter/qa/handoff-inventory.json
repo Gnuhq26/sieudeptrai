@@ -1,0 +1,377 @@
+{
+  "version": "1.0",
+  "mockups": [
+    {
+      "path": "mockups/desktop/00-only-for-you.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "b64d3502e2fb8e17637e3d0b512f61ec188461c06f9156086622f9055f327dd4"
+    },
+    {
+      "path": "mockups/desktop/01-special-day.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "fa767a650ff5f6a8b7e584121a4ba9257ec063ce9a5386d178989d6c75c8c5cc"
+    },
+    {
+      "path": "mockups/desktop/02-through-my-eyes.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "cdd777b41302896caa7dde1701b56ed52b2063fbbe7e474ef3998bf8e224d56a"
+    },
+    {
+      "path": "mockups/desktop/03-letter-from-afar.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "c0cbf6aa78faf5f59a5643f8e25bb7f03518f415111e924ee9ba00dd0166f870"
+    },
+    {
+      "path": "mockups/desktop/04-until-i-see-you.png",
+      "width": 1586,
+      "height": 992,
+      "sha256": "19a545399f80ed9c272f1fad412f1873fd33137290b51de510ae9f896f74e0dd"
+    },
+    {
+      "path": "mockups/mobile/00-only-for-you.png",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "9ed816a9795b3ef43d7bb6c2e5781cbb6afcba337c958a9663a95e45bc875d94"
+    },
+    {
+      "path": "mockups/mobile/01-special-day.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "e3fd653bb9f402ba6c72d4c60a8fe1fc0692433564b151e552cce5d90ebfb879"
+    },
+    {
+      "path": "mockups/mobile/02-through-my-eyes.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "f9670844342a2523ca969aa2bf8ea8f666dbbf85c0cb1efb1de8aeeeac285275"
+    },
+    {
+      "path": "mockups/mobile/03-letter-from-afar.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "b0cbad938829a10bd5cb7fa413e142eaa99fd56b05eefab37e8b4acd143b724c"
+    },
+    {
+      "path": "mockups/mobile/04-until-i-see-you.png",
+      "width": 941,
+      "height": 1672,
+      "sha256": "68ec84d9d97fcbddcd42bf7b5351e0ecc6ae1894f720e26e2b60309bc924592c"
+    }
+  ],
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 164,
+      "sha256": "56651bc4130f1d32eef9601ab3c64c57684c20654bc8f3406cad35ef98607053"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 230,
+      "sha256": "88c676af1ac229db1dedda5f83fc40af2898dcbb2ffc7910423769210b2feb04"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3521,
+      "sha256": "f4930596126b7aeef7d5889f808131053ffa61fbefc1a185f1792a668a0b51dd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2641,
+      "sha256": "88f04778aac8dab794b590c212514e8275f224e6f7fbdf1eb7f25b445fd3e703"
+    },
+    {
+      "path": "asset-manifest.json",
+      "bytes": 6363,
+      "sha256": "d5b4b1fcb6027fa82700e5e6647f21722f5964362420bdab24a82374505b5cd0"
+    },
+    {
+      "path": "assets/backgrounds/burgundy-velvet.webp",
+      "bytes": 317338,
+      "sha256": "4345809b7fc164a348b31b80a6cd66abc57c7c32e5d29eb28c87b5252da182f0"
+    },
+    {
+      "path": "assets/backgrounds/midnight-scene.webp",
+      "bytes": 196474,
+      "sha256": "c2d37f3c6360bc2545e49a2ccb97ad53116d851ed77c34864adb4e4786789027"
+    },
+    {
+      "path": "assets/backgrounds/paper-texture.webp",
+      "bytes": 407406,
+      "sha256": "07bc4eb06da8c6588a34781b74e5a6e6fe6ed9f844d04d6338a37795072cff26"
+    },
+    {
+      "path": "assets/decorations/bow.webp",
+      "bytes": 97554,
+      "sha256": "2e76a03633d77413ffb4dcc90adb1c294c15ca9d1ddad0ebe692ff99d2091c18"
+    },
+    {
+      "path": "assets/decorations/dried-flowers.webp",
+      "bytes": 59480,
+      "sha256": "108724fbabfe485ed539c1bb37613504b4628e8c2bc9b8722833bd252cd1d5c1"
+    },
+    {
+      "path": "assets/decorations/paper-strip-long.webp",
+      "bytes": 28690,
+      "sha256": "7f80efb55cd45ac829537f42f97cfe7ebc20916e7cf9aa4c6ea3caf22beb42d0"
+    },
+    {
+      "path": "assets/decorations/paper-strip-small.webp",
+      "bytes": 19158,
+      "sha256": "05e3bf6e10725cf2753479e9a707a6a3ee16d5536ba6774cb3391204a9d73223"
+    },
+    {
+      "path": "assets/decorations/pressed-burgundy-flower.webp",
+      "bytes": 31124,
+      "sha256": "44b29c80aa166b846c5132ec2615643a9e3d3f1001187898aa1bbb6a8b3b9b8d"
+    },
+    {
+      "path": "assets/decorations/ribbon.webp",
+      "bytes": 35792,
+      "sha256": "ff36e6ad69cf8f0cd369ef707aa81873c839827eeb568421b7682f00019eb1e2"
+    },
+    {
+      "path": "assets/decorations/single-lily.webp",
+      "bytes": 56186,
+      "sha256": "dfffb0c9e591c4f409c3b3c88a38b47b4e7e0e63114877c7ecc574de44ceeb4f"
+    },
+    {
+      "path": "assets/decorations/tape-cream.webp",
+      "bytes": 21080,
+      "sha256": "936d5010a7540d2841035588df1393c06033f895f503f937e38bfc1030086929"
+    },
+    {
+      "path": "assets/decorations/tape-rose.webp",
+      "bytes": 22664,
+      "sha256": "96d3ffb7b5581d4d699ee7f0060b59b10d97027e37d8c97627812bed77e761c6"
+    },
+    {
+      "path": "assets/decorations/torn-paper.webp",
+      "bytes": 46660,
+      "sha256": "c3ba12969ec6cde9a64bf3d3378195522559210476f45a521e8fec98190cd43f"
+    },
+    {
+      "path": "assets/decorations/wax-seal.webp",
+      "bytes": 35130,
+      "sha256": "c7d873029f5224b0817f5a627e897ece49130b8c56147d2e18cc40f85ac02fe2"
+    },
+    {
+      "path": "assets/decorations/white-lilies.webp",
+      "bytes": 245422,
+      "sha256": "33ecc31fa2c5d5ba6ec113c3c706cc568da750bf8fa812371f0ba505e3504959"
+    },
+    {
+      "path": "assets/envelope/envelope-closed.webp",
+      "bytes": 395252,
+      "sha256": "9dd644609571a103d4986851fca2a988f3b52b0fbdf10e78190a30691375ecd2"
+    },
+    {
+      "path": "assets/envelope/envelope-opened.webp",
+      "bytes": 397544,
+      "sha256": "cb1c2fda09f70c47af71f9b8aa387568c6802a188e309b281be51303f228bd3b"
+    },
+    {
+      "path": "content/README.md",
+      "bytes": 546,
+      "sha256": "1babd782a42b9ee9ac9a076c13f0b5b3d4851b95f7de39094abf1e7dc1bf7663"
+    },
+    {
+      "path": "content/content.example.json",
+      "bytes": 761,
+      "sha256": "d52abb01fa759ac0134c7618feb97ee43fe5cae54d60f84c42aa770eebfb93b4"
+    },
+    {
+      "path": "content/media-map.example.json",
+      "bytes": 40,
+      "sha256": "ba1aa309c2d37d3d4f2e992ed98112296f61a6e777e0ff803cbfcf3068360c02"
+    },
+    {
+      "path": "docs/ACCEPTANCE_CRITERIA.md",
+      "bytes": 5039,
+      "sha256": "63fb884b3e6fa37a52fd6b887102406068e3e31634bb885f94a3e9565f514ca0"
+    },
+    {
+      "path": "docs/ASSET_GUIDE.md",
+      "bytes": 6858,
+      "sha256": "6dfa7f76c0a64e7cffae6570678228c9abe045bd72b9fe55ed745c1343b68ef9"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "bytes": 3738,
+      "sha256": "7240f3191ad870492f31153a52b4cda3e2206ecb24a16ee8220775b7d060f856"
+    },
+    {
+      "path": "docs/CONTENT_SPEC.md",
+      "bytes": 3340,
+      "sha256": "06a17f21171166cfd48ed02940223dcebeaaea9e1905973329be7123be780322"
+    },
+    {
+      "path": "docs/DESIGN_SYSTEM.md",
+      "bytes": 6267,
+      "sha256": "e6f865d073045821533e5905d7afdfed62c887e78c125acc0bf88e270d273196"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_PLAN.md",
+      "bytes": 3731,
+      "sha256": "3b17f399604ccc4a33108e4da20f9f247f6846577de2d719b8b0394fae151e61"
+    },
+    {
+      "path": "docs/MOTION_SPEC.md",
+      "bytes": 21269,
+      "sha256": "7994375fefb4b90520dafa3e7358bcd4eac4cc3a740e4c82a4e9fa0d07247e19"
+    },
+    {
+      "path": "docs/PROJECT_BRIEF.md",
+      "bytes": 2660,
+      "sha256": "16749f3e61dd67fb224b3c7244784043f73d2f1a66da870f856962d490af021b"
+    },
+    {
+      "path": "docs/RESPONSIVE_SPEC.md",
+      "bytes": 20251,
+      "sha256": "2838164a7b0cfb55041a56544b94dd496c3770b332ba87c2ea733bc26a2132c6"
+    },
+    {
+      "path": "docs/SECURITY_SPEC.md",
+      "bytes": 7024,
+      "sha256": "8afa66a8445e046d85e6f0398803009685ef246a4dfa5183dc8c35b5f3034963"
+    },
+    {
+      "path": "docs/SOUND_SPEC.md",
+      "bytes": 20364,
+      "sha256": "baac22b9b34e811049745ac7edaa1c5fee25dc756221ad9fc951a1b53a4132c6"
+    },
+    {
+      "path": "docs/TECHNICAL_SPEC.md",
+      "bytes": 28557,
+      "sha256": "248445d22e5eee96f749a90cfe0ad18fbb951ebc2b97ecf4ae29eb7f5606bf07"
+    },
+    {
+      "path": "mockups/desktop/00-only-for-you.png",
+      "bytes": 2804090,
+      "sha256": "b64d3502e2fb8e17637e3d0b512f61ec188461c06f9156086622f9055f327dd4"
+    },
+    {
+      "path": "mockups/desktop/01-special-day.png",
+      "bytes": 2723325,
+      "sha256": "fa767a650ff5f6a8b7e584121a4ba9257ec063ce9a5386d178989d6c75c8c5cc"
+    },
+    {
+      "path": "mockups/desktop/02-through-my-eyes.png",
+      "bytes": 2853003,
+      "sha256": "cdd777b41302896caa7dde1701b56ed52b2063fbbe7e474ef3998bf8e224d56a"
+    },
+    {
+      "path": "mockups/desktop/03-letter-from-afar.png",
+      "bytes": 2843074,
+      "sha256": "c0cbf6aa78faf5f59a5643f8e25bb7f03518f415111e924ee9ba00dd0166f870"
+    },
+    {
+      "path": "mockups/desktop/04-until-i-see-you.png",
+      "bytes": 2216083,
+      "sha256": "19a545399f80ed9c272f1fad412f1873fd33137290b51de510ae9f896f74e0dd"
+    },
+    {
+      "path": "mockups/mobile/00-only-for-you.png",
+      "bytes": 2900707,
+      "sha256": "9ed816a9795b3ef43d7bb6c2e5781cbb6afcba337c958a9663a95e45bc875d94"
+    },
+    {
+      "path": "mockups/mobile/01-special-day.png",
+      "bytes": 2534407,
+      "sha256": "e3fd653bb9f402ba6c72d4c60a8fe1fc0692433564b151e552cce5d90ebfb879"
+    },
+    {
+      "path": "mockups/mobile/02-through-my-eyes.png",
+      "bytes": 2796894,
+      "sha256": "f9670844342a2523ca969aa2bf8ea8f666dbbf85c0cb1efb1de8aeeeac285275"
+    },
+    {
+      "path": "mockups/mobile/03-letter-from-afar.png",
+      "bytes": 2785482,
+      "sha256": "b0cbad938829a10bd5cb7fa413e142eaa99fd56b05eefab37e8b4acd143b724c"
+    },
+    {
+      "path": "mockups/mobile/04-until-i-see-you.png",
+      "bytes": 2131739,
+      "sha256": "68ec84d9d97fcbddcd42bf7b5351e0ecc6ae1894f720e26e2b60309bc924592c"
+    },
+    {
+      "path": "originals/burgundy-velvet.png",
+      "bytes": 2371821,
+      "sha256": "28388381f3bf9d0df4f82ebeddac83a4090544f59b7ba70860595c5b43b268bc"
+    },
+    {
+      "path": "originals/envelope-closed.png",
+      "bytes": 2152865,
+      "sha256": "ba50e7f89ac2d282838e9dda05262379f65a9476ab6a165deb2e455caa22207a"
+    },
+    {
+      "path": "originals/envelope-opened.png",
+      "bytes": 2409738,
+      "sha256": "9a58348c011f3eef326779f6d67c7bc71ee821aa7ef65279cd4f6445c6181a84"
+    },
+    {
+      "path": "originals/midnight-scene.png",
+      "bytes": 2017036,
+      "sha256": "7b4780ce48d202c6b0379b976725fb6cb719e256848ad9313978a7bb32aa6ef9"
+    },
+    {
+      "path": "originals/paper-texture.png",
+      "bytes": 2740020,
+      "sha256": "7011479b6d569415569f6680d5ce3586af5400f9da2c1171cd0eb448d6b53cc5"
+    },
+    {
+      "path": "originals/scrapbook-elements.png",
+      "bytes": 2003481,
+      "sha256": "e19c1d2fc24426e9cc308d6d285fc248259be5be22a0494b950d4462a98248d3"
+    },
+    {
+      "path": "originals/white-lilies.png",
+      "bytes": 1423328,
+      "sha256": "6ef19f3cdb994e8b0d5cee81e24002727f49985db6a34d3524aa94f8c54226ed"
+    },
+    {
+      "path": "prompts/CODEX_START_PROMPT.md",
+      "bytes": 1861,
+      "sha256": "3411ff8ba3d74ea3af68a71c32cad0adcd8d8ad38778bd1e236ebc1a001d67fc"
+    },
+    {
+      "path": "prototype/index.html",
+      "bytes": 5031085,
+      "sha256": "c48e9ab4d1aa8be1a63bef29b755eb6d2dd8d67f1f2de69fd705813eb2779f40"
+    },
+    {
+      "path": "qa/HANDOFF_QA.md",
+      "bytes": 1248,
+      "sha256": "a5b98a39ef8ba610fb63d83abd0bc9cf998fa2c0dbab387513dbb628657a7130"
+    },
+    {
+      "path": "qa/asset-preview.jpg",
+      "bytes": 208755,
+      "sha256": "eeca04d678294e239f34db29ccfda558f9d2fabffff80cf4c00679749f5d9884"
+    },
+    {
+      "path": "qa/prototype-desktop-qa.png",
+      "bytes": 1776730,
+      "sha256": "1dcb7decb996d9363f33611fb867d7dc502b2ab9ddb84f26377a91300776576c"
+    },
+    {
+      "path": "qa/prototype-mobile-qa.png",
+      "bytes": 599749,
+      "sha256": "3ce4211732a97e680820d219a31823e84086fa030eaec651c0158ae3f7d313bf"
+    },
+    {
+      "path": "qa/prototype-reference-contact.jpg",
+      "bytes": 110163,
+      "sha256": "fecdc704cc58a8733d4f162830c1e36d7d13743f2e5ea9330f839378fb780f94"
+    },
+    {
+      "path": "qa/source-checksums.json",
+      "bytes": 2465,
+      "sha256": "a47d1b67cec7e122b86d671fe1d50113f005cf69820d61b2d4d704ab3dd13433"
+    }
+  ]
+}

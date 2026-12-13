@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#3c1016">
+    <meta property="og:title" content="A December Letter">
+    <meta property="og:type" content="website">
+    <title>A December Letter</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <main class="stage">
+      <section class="stationery" data-gate data-state="locked" aria-labelledby="gate-heading">
+        <div class="paper-border" aria-hidden="true">
+          <span class="paper-corner paper-corner--top-left"><i></i></span>
+          <span class="paper-corner paper-corner--top-right"><i></i></span>
+          <span class="paper-corner paper-corner--bottom-left"><i></i></span>
+          <span class="paper-corner paper-corner--bottom-right"><i></i></span>
+        </div>
+        <img class="ribbon-drape" src="/src/assets/ribbon.webp" alt="" width="722" height="279">
+
+        <header class="masthead" lang="en">
+          <p class="wordmark">A December Letter</p>
+          <div class="rule rule--masthead" aria-hidden="true"><span class="star"></span></div>
+        </header>
+
+        <div class="gate-layout">
+          <div class="still-life" aria-hidden="true">
+            <span class="still-life__shadow"></span>
+            <img class="still-life__ribbon" src="/src/assets/ribbon.webp" alt="" width="722" height="279">
+            <img class="still-life__sprig" src="/src/assets/dried-flowers.webp" alt="" width="346" height="385">
+            <span class="still-life__insert still-life__insert--underlay"></span>
+            <span class="still-life__insert"></span>
+            <div class="still-life__envelope">
+              <img src="/src/assets/envelope-closed.webp" alt="" width="1040" height="690" fetchpriority="high">
+            </div>
+            <img class="still-life__sprig still-life__sprig--front" src="/src/assets/dried-flowers.webp" alt="" width="346" height="385">
+            <img class="still-life__lily" src="/src/assets/single-lily.webp" alt="" width="392" height="444">
+          </div>
+
+          <div class="gate-copy">
+            <h1 id="gate-heading" lang="en" tabindex="-1">Only For You.</h1>
+            <div class="rule rule--bow" aria-hidden="true"><span class="bow"></span></div>
+
+            <div class="gate-invitation" data-invitation>
+              <p class="invitation">Có một món quà nhỏ đang đợi em.</p>
+              <p class="invitation" id="pin-hint">Nhập mã bí mật để mở nhé. <span aria-hidden="true">♡</span></p>
+            </div>
+
+            <form class="gate-form" data-form method="post" action="/api/unlock" novalidate>
+              <label class="visually-hidden" for="gift-pin">Mã mở quà</label>
+              <span class="visually-hidden" id="pin-length">Mã gồm 6 chữ số.</span>
+              <div class="pin" data-pin>
+                <div class="pin__slots" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <input id="gift-pin" name="pin" type="password" inputmode="numeric" maxlength="6"
+                  pattern="[0-9]{6}" autocomplete="off" autocapitalize="off" spellcheck="false"
+                  enterkeyhint="go" aria-describedby="pin-hint pin-length gate-status" required>
+              </div>
+              <button class="plate-button" data-submit type="submit" disabled>
+                <span data-submit-label>Mở món quà</span><span data-submit-heart aria-hidden="true">♡</span>
+              </button>
+            </form>
+
+            <div class="content-retry" data-content-retry hidden>
+              <button class="plate-button" type="button" data-retry>Thử tải lại</button>
+              <button class="text-button" type="button" data-cancel>Khóa lại</button>
+            </div>
+
+            <p class="gate-status" id="gate-status" data-status role="status" aria-atomic="true"></p>
+            <noscript><p class="noscript">Hãy bật JavaScript để nhập mã mở quà.</p></noscript>
+            <div class="rule rule--foot" aria-hidden="true"><span class="foot-mark"></span></div>
+            <p class="gate-footer" lang="en">Not everyone has the key to this little world.<br>But you do.</p>
+          </div>
+        </div>
+
+        <div class="paper-ornaments" aria-hidden="true">
+          <img class="paper-ornaments__ribbon" src="/src/assets/ribbon.webp" alt="" width="722" height="279">
+          <img class="paper-ornaments__flowers" src="/src/assets/white-lilies.webp" alt="" width="760" height="694">
+        </div>
+      </section>
+      <section class="story" data-story aria-labelledby="story-heading" hidden></section>
+    </main>
+  </body>
+</html>

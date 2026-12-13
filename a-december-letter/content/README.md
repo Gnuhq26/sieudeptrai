@@ -1,0 +1,2 @@
+# Synthetic fixtures only
+`content.example.json` intentionally contains owner placeholders and no real media. `media-map.example.json` is empty by design. A future private media map may contain an allowlisted ID with a private storage key and validated MIME type. This is a schema example, not a production payload. Copy into ignored `private-content/` to author locally; never place real data in this tracked directory. See CONTENT_SPEC. Use generic synthetic fixture copy for screenshots; do not use final personal text in automated artifacts.

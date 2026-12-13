@@ -1,0 +1,68 @@
+[
+  {
+    "path": "mockups/01-special-day.png",
+    "source_name": "a_detailed_high_fidelity_mobile_ui_mockup_iphone.png",
+    "sha256": "e3fd653bb9f402ba6c72d4c60a8fe1fc0692433564b151e552cce5d90ebfb879",
+    "bytes": 2534407
+  },
+  {
+    "path": "mockups/02-through-my-eyes.png",
+    "source_name": "a_cozy_romantic_scrapbook_style_mobile_ui_illustr.png",
+    "sha256": "f9670844342a2523ca969aa2bf8ea8f666dbbf85c0cb1efb1de8aeeeac285275",
+    "bytes": 2796894
+  },
+  {
+    "path": "mockups/03-letter-from-afar.png",
+    "source_name": "a_side_by_side_pair_of_high_fidelity_iphone_mockup.png",
+    "sha256": "b0cbad938829a10bd5cb7fa413e142eaa99fd56b05eefab37e8b4acd143b724c",
+    "bytes": 2785482
+  },
+  {
+    "path": "mockups/04-until-i-see-you.png",
+    "source_name": "a_cinematic_romantic_cinematic_styled_mobile_ui.png",
+    "sha256": "68ec84d9d97fcbddcd42bf7b5351e0ecc6ae1894f720e26e2b60309bc924592c",
+    "bytes": 2131739
+  },
+  {
+    "path": "originals/burgundy-velvet.png",
+    "source_name": "luxurious_burgundy_velvet_folds.png",
+    "sha256": "28388381f3bf9d0df4f82ebeddac83a4090544f59b7ba70860595c5b43b268bc",
+    "bytes": 2371821
+  },
+  {
+    "path": "originals/envelope-closed.png",
+    "source_name": "vintage_ivory_envelope_with_burgundy_lily_seal.png",
+    "sha256": "ba50e7f89ac2d282838e9dda05262379f65a9476ab6a165deb2e455caa22207a",
+    "bytes": 2152865
+  },
+  {
+    "path": "originals/envelope-opened.png",
+    "source_name": "vintage_burgundy_sealed_letter_ensemble.png",
+    "sha256": "9a58348c011f3eef326779f6d67c7bc71ee821aa7ef65279cd4f6445c6181a84",
+    "bytes": 2409738
+  },
+  {
+    "path": "originals/midnight-scene.png",
+    "source_name": "moonlit_letter_and_candlelit_books.png",
+    "sha256": "7b4780ce48d202c6b0379b976725fb6cb719e256848ad9313978a7bb32aa6ef9",
+    "bytes": 2017036
+  },
+  {
+    "path": "originals/paper-texture.png",
+    "source_name": "antique_ivory_handmade_paper_texture.png",
+    "sha256": "7011479b6d569415569f6680d5ce3586af5400f9da2c1171cd0eb448d6b53cc5",
+    "bytes": 2740020
+  },
+  {
+    "path": "originals/scrapbook-elements.png",
+    "source_name": "vintage_burgundy_scrapbook_elements.png",
+    "sha256": "e19c1d2fc24426e9cc308d6d285fc248259be5be22a0494b950d4462a98248d3",
+    "bytes": 2003481
+  },
+  {
+    "path": "originals/white-lilies.png",
+    "source_name": "vintage_cream_lily_bouquet.png",
+    "sha256": "6ef19f3cdb994e8b0d5cee81e24002727f49985db6a34d3524aa94f8c54226ed",
+    "bytes": 1423328
+  }
+]

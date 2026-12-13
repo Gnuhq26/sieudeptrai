@@ -1,0 +1,18 @@
+[
+  {
+    "viewport": [
+      393,
+      852
+    ],
+    "result": "pass",
+    "checks": "delivery confirm, unbox, candles, memories album/flip, film, letter page/zoom, bonus/back/reset, no horizontal overflow at captured states, no page errors or failed requests"
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "result": "pass",
+    "checks": "delivery confirm, unbox, candles, memories album/flip, film, letter page/zoom, bonus/back/reset, no horizontal overflow at captured states, no page errors or failed requests"
+  }
+]

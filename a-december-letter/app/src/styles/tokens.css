@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  --ivory: #f2e5d2;
+  --paper-light: #fff9ee;
+  --burgundy: #702c35;
+  --wax: #5e151b;
+  --velvet: #3c1016;
+  --espresso: #49362c;
+  --antique-gold: #b49a7c;
+  --engraving: #865d3e;
+  --dusty-rose: #a9837c;
+  --midnight: #1c232d;
+  --focus: #662326;
+  --ink: #512c20;
+  --error: #79212c;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --touch-target: 44px;
+  --motion-press: 150ms;
+  --motion-enter: 380ms;
+  --ease-out-paper: cubic-bezier(.22, 1, .36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-block: 1rem max(1rem, env(safe-area-inset-bottom));
+}
+
+body {
+  margin: 0;
+  background-color: var(--velvet);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
